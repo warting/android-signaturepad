@@ -7,7 +7,7 @@ composeMultiplatform = "1.12.2"
 screenshot = "0.0.1-alpha17"
 core = "1.19.1"
 io-gitlab-arturbosch-detekt = "1.23.8"
-kotlin = "2.4.21"
+kotlin = "2.5.0"
 navigation3UiAndroid = "1.2.1"
 
 [libraries]
